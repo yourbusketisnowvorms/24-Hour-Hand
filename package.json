@@ -1,0 +1,246 @@
+{
+  "name": "24_hour_hand",
+  "author": "yourbusketisnowvorms",
+  "version": "1.2.1",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  },
+  "pebble": {
+    "displayName": "24 Hour Hand",
+    "uuid": "7f79650f-e17e-4860-aa4c-4c8805a62a6b",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "gabbro"
+    ],
+    "capabilities": [
+      "configurable"
+    ],
+    "usesPermissions": [
+      "Location"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "BackgroundColor",
+      "TickColor",
+      "HandColor",
+      "CenterRingColor",
+      "HandShape",
+      "HandWidth",
+      "HandLength",
+      "HandTailLength",
+      "UpdateInterval",
+      "DialMode",
+      "DialStyle",
+      "CardinalStyle",
+      "RomanRadial",
+      "NumeralFont",
+      "NumeralSize",
+      "NumeralBold",
+      "OraItalicaAvemaria",
+      "LocationLat",
+      "LocationLon",
+      "DateLayout",
+      "DateFormat",
+      "DateWeekday",
+      "DatePosition",
+      "DateStyle",
+      "DateAutoFlip",
+      "DateFont",
+      "DateSize",
+      "DateBold",
+      "DateColor",
+      "DateAccentColor"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "FONT_SANS_REG_24",
+          "file": "fonts/NotoSans-Regular.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_SANS_REG_30",
+          "file": "fonts/NotoSans-Regular.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_SANS_BOLD_24",
+          "file": "fonts/NotoSans-Bold.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_SANS_BOLD_30",
+          "file": "fonts/NotoSans-Bold.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_SERIF_REG_24",
+          "file": "fonts/NotoSerif-Regular.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_SERIF_REG_30",
+          "file": "fonts/NotoSerif-Regular.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_SERIF_BOLD_24",
+          "file": "fonts/NotoSerif-Bold.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_SERIF_BOLD_30",
+          "file": "fonts/NotoSerif-Bold.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_MONO_REG_24",
+          "file": "fonts/LiberationMono-Regular.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_MONO_REG_30",
+          "file": "fonts/LiberationMono-Regular.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_MONO_BOLD_24",
+          "file": "fonts/LiberationMono-Bold.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_MONO_BOLD_30",
+          "file": "fonts/LiberationMono-Bold.ttf",
+          "characterRegex": "[0-9]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SANS_REG_12",
+          "file": "fonts/NotoSans-Regular.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SANS_REG_14",
+          "file": "fonts/NotoSans-Regular.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SANS_REG_18",
+          "file": "fonts/NotoSans-Regular.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SANS_BOLD_12",
+          "file": "fonts/NotoSans-Bold.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SANS_BOLD_14",
+          "file": "fonts/NotoSans-Bold.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SANS_BOLD_18",
+          "file": "fonts/NotoSans-Bold.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SERIF_REG_12",
+          "file": "fonts/NotoSerif-Regular.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SERIF_REG_14",
+          "file": "fonts/NotoSerif-Regular.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SERIF_REG_18",
+          "file": "fonts/NotoSerif-Regular.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SERIF_BOLD_12",
+          "file": "fonts/NotoSerif-Bold.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SERIF_BOLD_14",
+          "file": "fonts/NotoSerif-Bold.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_SERIF_BOLD_18",
+          "file": "fonts/NotoSerif-Bold.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_MONO_REG_12",
+          "file": "fonts/LiberationMono-Regular.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_MONO_REG_14",
+          "file": "fonts/LiberationMono-Regular.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_MONO_REG_18",
+          "file": "fonts/LiberationMono-Regular.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_MONO_BOLD_12",
+          "file": "fonts/LiberationMono-Bold.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_MONO_BOLD_14",
+          "file": "fonts/LiberationMono-Bold.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        },
+        {
+          "type": "font",
+          "name": "FONT_DATE_MONO_BOLD_18",
+          "file": "fonts/LiberationMono-Bold.ttf",
+          "characterRegex": "[0-9A-Z/· -]"
+        }
+      ]
+    }
+  }
+}
