@@ -6,9 +6,9 @@ A customizable 24-hour analog Pebble watchface targeting **gabbro** (Pebble Roun
 
 ## Showcase
 
-| Classic Ticks | Serif Roman (Ivory) | Radial Roman (Dark) | Ora Italica (Arabic) | Cardinal Roman |
+| Default (Roman + Ring) | Serif Roman (Ivory) | Radial Roman (Dark) | Ora Italica (Arabic) | Cardinal Roman |
 | :---: | :---: | :---: | :---: | :---: |
-| ![Classic Ticks](screenshots/gabbro_01_classic_ticks.gif) | ![Serif Roman](screenshots/gabbro_02_roman_serif_ivory.gif) | ![Radial Roman](screenshots/gabbro_03_roman_spoke_dark.gif) | ![Ora Italica](screenshots/gabbro_04_ora_italica_arabic.gif) | ![Cardinal Roman](screenshots/gabbro_05_cardinal_roman_green.gif) |
+| ![Default](screenshots/gabbro_01_default.gif) | ![Serif Roman](screenshots/gabbro_02_roman_serif_ivory.gif) | ![Radial Roman](screenshots/gabbro_03_roman_spoke_dark.gif) | ![Ora Italica](screenshots/gabbro_04_ora_italica_arabic.gif) | ![Cardinal Roman](screenshots/gabbro_05_cardinal_roman_green.gif) |
 
 | Cardinal Arabic + Date | Boxed Date (Auto-Flip) | Inverted Roman Date | Calendar Ring | Ring + Date Window |
 | :---: | :---: | :---: | :---: | :---: |

@@ -65,7 +65,7 @@ module.exports = [
       {
         "type": "select",
         "messageKey": "DialStyle",
-        "defaultValue": "0",
+        "defaultValue": "1",
         "label": "Marker Style",
         "serializeValueAs": "integer",
         "options": [
@@ -109,12 +109,12 @@ module.exports = [
         "messageKey": "RomanRadial",
         "label": "Center-Out Orientation",
         "description": "Write each numeral outward from the center instead of around the circle.",
-        "defaultValue": false
+        "defaultValue": true
       },
       {
         "type": "select",
         "messageKey": "NumeralFont",
-        "defaultValue": "0",
+        "defaultValue": "1",
         "label": "Typeface",
         "description": "Applies to Arabic numerals and Roman numeral stroke style.",
         "serializeValueAs": "integer",
@@ -136,7 +136,7 @@ module.exports = [
       {
         "type": "select",
         "messageKey": "NumeralSize",
-        "defaultValue": "1",
+        "defaultValue": "2",
         "label": "Size",
         "serializeValueAs": "integer",
         "options": [
@@ -172,7 +172,7 @@ module.exports = [
       {
         "type": "select",
         "messageKey": "DateLayout",
-        "defaultValue": "0",
+        "defaultValue": "2",
         "label": "Display",
         "description": "Show a classic date window, a 12-month and day-of-month ring, or both.",
         "serializeValueAs": "integer",
@@ -296,7 +296,7 @@ module.exports = [
       {
         "type": "select",
         "messageKey": "DateFont",
-        "defaultValue": "0",
+        "defaultValue": "1",
         "label": "Typeface",
         "description": "Independent from the dial numeral typeface.",
         "serializeValueAs": "integer",
@@ -318,7 +318,7 @@ module.exports = [
       {
         "type": "select",
         "messageKey": "DateSize",
-        "defaultValue": "1",
+        "defaultValue": "0",
         "label": "Size",
         "description": "Ring modes cap at Medium to keep labels clear.",
         "serializeValueAs": "integer",
@@ -341,7 +341,7 @@ module.exports = [
         "type": "toggle",
         "messageKey": "DateBold",
         "label": "Bold",
-        "defaultValue": true
+        "defaultValue": false
       },
       {
         "type": "color",

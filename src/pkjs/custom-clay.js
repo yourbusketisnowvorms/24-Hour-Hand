@@ -151,7 +151,7 @@ module.exports = function(minified) {
     }
 
     function updateStyleOptionVisibility() {
-      var style = dialStyleItem ? parseInt(dialStyleItem.get(), 10) : 0;
+      var style = dialStyleItem ? parseInt(dialStyleItem.get(), 10) : 1;
       var cardStyle = cardinalStyleItem ? parseInt(cardinalStyleItem.get(), 10) : 0;
       setItemsVisible([cardinalStyleItem], style === 3);
       setItemsVisible([romanRadialItem], style === 1 || (style === 3 && cardStyle === 1));
@@ -159,7 +159,7 @@ module.exports = function(minified) {
     }
 
     function updateDateOptionVisibility() {
-      var layout = dateLayoutItem ? parseInt(dateLayoutItem.get(), 10) : 0;
+      var layout = dateLayoutItem ? parseInt(dateLayoutItem.get(), 10) : 2;
       setItemsVisible([dateFormatItem, dateWeekdayItem, datePositionItem, dateStyleItem, dateAutoFlipItem],
                       layout === 1 || layout === 3);
       setItemsVisible([dateFontItem, dateSizeItem, dateBoldItem, dateColorItem, dateAccentItem],
@@ -195,7 +195,7 @@ module.exports = function(minified) {
     }
 
     function drawDateAndRing(cx, cy, bgColor, handAngle, scalePx) {
-      var dateLayout = dateLayoutItem ? parseInt(dateLayoutItem.get(), 10) : 0;
+      var dateLayout = dateLayoutItem ? parseInt(dateLayoutItem.get(), 10) : 2;
       if (dateLayout === 0) {
         return;
       }
@@ -207,9 +207,9 @@ module.exports = function(minified) {
       var curWday = today.getDay();
       var dateColor = dateColorItem ? intToCssColor(dateColorItem.get()) : '#000000';
       var dateAccent = dateAccentItem ? intToCssColor(dateAccentItem.get()) : '#ff5500';
-      var dateFontIdx = dateFontItem ? parseInt(dateFontItem.get(), 10) : 0;
-      var dateSizeIdx = dateSizeItem ? parseInt(dateSizeItem.get(), 10) : 1;
-      var dateBold = dateBoldItem ? !!dateBoldItem.get() : true;
+      var dateFontIdx = dateFontItem ? parseInt(dateFontItem.get(), 10) : 1;
+      var dateSizeIdx = dateSizeItem ? parseInt(dateSizeItem.get(), 10) : 0;
+      var dateBold = dateBoldItem ? !!dateBoldItem.get() : false;
       var dateFamily = (dateFontIdx === 1) ? 'serif' : ((dateFontIdx === 2) ? 'monospace' : 'sans-serif');
       var dateWeight = dateBold ? 'bold' : 'normal';
 
@@ -652,11 +652,11 @@ module.exports = function(minified) {
       ctx.fillRect(0, 0, size, size);
 
       // Dial markers (Ticks, Roman I–XXIV, Arabic 0–23, Cardinal)
-      var dialStyle = dialStyleItem ? parseInt(dialStyleItem.get(), 10) : 0;
-      var numFont = numeralFontItem ? parseInt(numeralFontItem.get(), 10) : 0;
-      var numSize = numeralSizeItem ? parseInt(numeralSizeItem.get(), 10) : 1;
+      var dialStyle = dialStyleItem ? parseInt(dialStyleItem.get(), 10) : 1;
+      var numFont = numeralFontItem ? parseInt(numeralFontItem.get(), 10) : 1;
+      var numSize = numeralSizeItem ? parseInt(numeralSizeItem.get(), 10) : 2;
       var numBold = numeralBoldItem ? !!numeralBoldItem.get() : true;
-      var isSpoke = !!(romanRadialItem && romanRadialItem.get());
+      var isSpoke = romanRadialItem ? !!romanRadialItem.get() : true;
       var cardStyle = cardinalStyleItem ? parseInt(cardinalStyleItem.get(), 10) : 0;
       var fontFamily = (numFont === 1) ? 'serif' : ((numFont === 2) ? 'monospace' : 'sans-serif');
       var fontWeight = numBold ? 'bold' : 'normal';
